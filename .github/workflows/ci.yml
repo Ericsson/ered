@@ -58,7 +58,7 @@ jobs:
           otp-version: ${{ matrix.otp-version }}
           rebar3-version: '3.25.1'
       - name: Install packages for common tests
-        uses: awalsh128/cache-apt-pkgs-action@acb598e5ddbc6f68a970c5da0688d2f3a9f04d05 # v1.6.0
+        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82 # v2.0.4
         with:
           packages: redis-server faketime
           version: 1.0
